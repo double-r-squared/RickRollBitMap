@@ -1,6 +1,6 @@
-# Frame Extractor
+# MP4 to Bitmap
 
-This program extracts all frames from an MP4 video file and saves them as PNG images.
+This program extracts all frames from an MP4 video file and saves them as PNG images. then conerts .
 
 ## Directory Structure
 
